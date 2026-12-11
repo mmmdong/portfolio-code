@@ -28,10 +28,15 @@ Unity 클라이언트 개발자 **김동현** 포트폴리오의 코드 발췌 �
 | `pixel-heroic-legend/pvp` | 7 | PVP 대전 유닛·전투·랭킹 UI | [3-2](https://mmmdong.github.io/portfolio/pixel-heroic-legend/) |
 | `return-hero/world-boss` | 4 | 월드보스 신규 콘텐츠와 랭킹 정산 | [3-2](https://mmmdong.github.io/portfolio/return-hero/) |
 | `eterna/steam-platform` | 7 | 플랫폼 추상화와 Steam·Android·iOS 로그인 분기 | [3-1](https://mmmdong.github.io/portfolio/eterna/) |
+| `nyangjari/solver` | 2 | 사람의 풀이 기법 T1~T6 를 쉬운 순서로 적용하는 솔버, 난이도 점수, 비트마스크 해 세기 | [3-1](https://mmmdong.github.io/portfolio/nyangjari/) |
+| `nyangjari/level-generator` | 2 | 시드 기반 레벨 생성 — 구역 키우기, 해가 1개가 될 때까지 경계 수선, 병렬 생성 메뉴 | [3-2](https://mmmdong.github.io/portfolio/nyangjari/) |
+| `nyangjari/hints` | 1 | 틀린 X 를 무시하는 힌트 상태, X · 고양이 · 생각 힌트 | [3-3](https://mmmdong.github.io/portfolio/nyangjari/) |
+| `nyangjari/board-input` | 2 | 엔진과 분리한 제스처 판정, 더블탭이 직전 탭의 X 를 되돌리는 보드 규칙 | [3-4](https://mmmdong.github.io/portfolio/nyangjari/) |
+| `nyangjari/tests` | 6 | 솔버 · 생성기 · 힌트 · 제스처 · 보드 EditMode 테스트, 화면 캡처 · 텍스트 넘침 PlayMode 테스트 | [3-5](https://mmmdong.github.io/portfolio/nyangjari/) |
 | `common-modules/chat-system` | 8 | 뒤끝 SDK 기반 채널별 실시간 채팅 | [본문](https://mmmdong.github.io/portfolio/chat-system/) |
 | `common-modules/ad-manager` | 2 | 보상형 광고를 콜백 하나로 소비하는 싱글턴 | [본문](https://mmmdong.github.io/portfolio/applovin/) |
 
-코드 57개 파일 전부 자체 작성입니다. 서드파티 라이브러리 소스는 없습니다.
+코드 70개 파일 전부 자체 작성입니다. 서드파티 라이브러리 소스는 없습니다.
 여기에 테이블 구조 발췌 3개가 더해집니다(아래).
 
 ## 테이블 발췌
